@@ -150,8 +150,8 @@ class Env(ABC):
         try:  # double check the proof
             s = self.initial_state
             for tac in self.proof:
-                s = self.pet.run_tac(s, tac)
-            self.pet.run_tac(s, "Qed.")
+                s = self.pet.run(s, tac)
+            self.pet.run(s, "Qed.")
             return True
         except PetanqueError:
             return False
@@ -216,7 +216,7 @@ class TacticEnv(Env):
     def proof_finished(self) -> bool:
         # Hack to bypass Petanque proof_finished flag
         try:
-            self.pet.run_tac(self.state, "Qed.")
+            self.pet.run(self.state, "Qed.")
             return True
         except PetanqueError:
             return False
@@ -232,7 +232,7 @@ class TacticEnv(Env):
             if self.verbose:
                 print("tactic:", tac)
             try:
-                self.state = self.pet.run_tac(self.state, tac, timeout=10)
+                self.state = self.pet.run(self.state, tac) # timeout = 10
                 self.previous_unsuccessful = []
                 self.proof.append(tac)
                 if self.verbose:
@@ -378,7 +378,7 @@ class TemplateEnv(Env):
                 # Replace by admit and continue to fix the end of the template
                 tac = "admit."
             try:
-                next_state = self.pet.run_tac(state, tac, timeout=10)
+                next_state = self.pet.run(state, tac) # timeout = 10
                 if tac in ["admit.", "give_up."]:
                     h = Template(state)
                     template.proof.append(h)

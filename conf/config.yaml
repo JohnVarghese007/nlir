@@ -1,4 +1,4 @@
-workspace: "examples"
+workspace: "benchmarks/miniF2F"
 file: null
 theorem: null
 replay: false
@@ -6,6 +6,8 @@ benchmark: null
 num_theorems: 100
 log_dir: "logs"
 weave: false
+start_theorem: 0
+end_theorem: 100000
 
 petanque:
   address: 127.0.0.1
@@ -20,6 +22,12 @@ search:
   max_steps: 10
   beam_size: 3
   n_responses: 4
+
+agent:
+  model_id: gpt-4o-mini
+  temperature: 0.2
+  api_key: "API_KEY"
+
 
 hydra:
   help:

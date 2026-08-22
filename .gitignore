@@ -6,3 +6,4 @@ poetry.lock
 outputs
 logs
 *.jsonl
+venv/

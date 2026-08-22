@@ -23,7 +23,7 @@ $ pip install -e .
 
 ## Getting started
 
-First launch `pet-server` in a terminal
+First launch `pet-server` in a terminal. This command comes from `coq-lsp`, so it must be on your PATH via the active opam environment.
 
 ```bash
 $ pet-server
@@ -132,3 +132,34 @@ $ python nlir-cli.py --config-name conf_bb search.mode=naive
 ```
 
 To run these benchmarks you need to download the [Logical Foundations](https://softwarefoundations.cis.upenn.edu/lf-current/index.html) and [Coq-BB5](https://github.com/ccz181078/Coq-BB5) in the parent directory (or change the `workspace` field in the config files).
+
+
+---
+
+## Notes on recent progress
+
+
+### The Idea
+
+Coq proofs naturally form a branching structure: each goal corresponds to a node, and each tactic application produces edges and potentially new subgoals. A graph‑based IR may allow more robust local repair compared to the existing linear tactic and template approaches.
+
+
+### Current status
+
+- Set up working environment and updated some deprecated API calls in the source.
+- Created a benchmarks/ folder and put the miniF2F benchmark suite. 
+- Verified that it can be run end to end with the command:
+
+```bash
+$ python nlir-cli.py benchmark=miniF2F start_theorem=0 end_theorem=4
+```
+ >> Make sure that **pet-server** is running in another terminal before running the benchmark.
+
+### Next Steps 
+
+Some of the next steps I have in mind are:
+- Getting the exact Logical Foundations and BB4 benchmarks running, for direct comparison to the NLIR paper.
+- Modifying the **petanque.py** file to introduce a GraphEnv class in addition to the existing TemplateEnv and TacticEnv classes.
+- Adding a new prompt file under **nlir/prompts/** that corresponds to the GraphEnv
+- Running the baseline as well as the new Graph-based IR on a small subset of ~20 ish theorems to see if the idea is viable.
+

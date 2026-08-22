@@ -1,0 +1,48 @@
+DIGEST 43b117bb011325d73345046587b250da
+FMiniF2F.test.amc12a_2019_p12
+R27:31 Stdlib.Reals.Reals <> <> lib
+R61:65 Stdlib.micromega.Psatz <> <> lib
+prf 98:112 <> amc12a_2019_p12
+R131:131 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 125:125 <> x:1
+binder 127:127 <> y:2
+R142:145 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R138:140 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R141:141 MiniF2F.test.amc12a_2019_p12 <> x:1 var
+R151:156 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R147:149 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R150:150 MiniF2F.test.amc12a_2019_p12 <> y:2 var
+R177:182 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R157:157 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R164:169 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R176:176 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R159:162 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R158:158 MiniF2F.test.amc12a_2019_p12 <> x:1 var
+R171:174 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R170:170 MiniF2F.test.amc12a_2019_p12 <> y:2 var
+R183:183 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R210:216 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R195:197 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R188:190 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R184:185 Stdlib.Reals.Rpower <> ln def
+R187:187 MiniF2F.test.amc12a_2019_p12 <> x:1 var
+R191:192 Stdlib.Reals.Rpower <> ln def
+R203:205 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R198:199 Stdlib.Reals.Rpower <> ln def
+R206:207 Stdlib.Reals.Rpower <> ln def
+R209:209 MiniF2F.test.amc12a_2019_p12 <> y:2 var
+R217:217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R228:234 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R223:225 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R219:221 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R218:218 MiniF2F.test.amc12a_2019_p12 <> x:1 var
+R222:222 MiniF2F.test.amc12a_2019_p12 <> y:2 var
+R256:258 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R235:235 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R253:254 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R246:248 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R236:237 Stdlib.Reals.Rpower <> ln def
+R241:243 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R240:240 MiniF2F.test.amc12a_2019_p12 <> x:1 var
+R244:244 MiniF2F.test.amc12a_2019_p12 <> y:2 var
+R249:250 Stdlib.Reals.Rpower <> ln def
